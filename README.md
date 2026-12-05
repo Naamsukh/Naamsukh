@@ -9,8 +9,6 @@ I am fascinated by numbers whether it's in engineering or in life, numbers play 
 
 Welcome to my GitHub! Feel free to explore my projects and reach out if you share  similar  interests.
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Naamsukh)](https://git.io/streak-stats)
-
 ### Find me:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naamsukh-jobanputra-1783601b1/) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Naamsukh2/)
